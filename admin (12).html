@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>LUME Admin</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <form id="login" hidden>
+    <h1>LUME Admin</h1>
+    <label>Email <input name="email" type="email" autocomplete="username" required></label>
+    <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+    <button class="primary">Sign in</button>
+  </form>
+
+  <p id="message" role="status">Loading…</p>
+
+  <main id="dash" hidden>
+    <header>
+      <h1>Reservations</h1>
+      <div><button id="export">Export CSV</button> <button id="logout">Sign out</button></div>
+    </header>
+    <dl class="stats">
+      <div><dt>Today’s bookings</dt><dd id="s-today">0</dd></div>
+      <div><dt>Today’s guests</dt><dd id="s-guests">0</dd></div>
+      <div><dt>Awaiting reply</dt><dd id="s-new">0</dd></div>
+    </dl>
+    <div class="filters">
+      <select id="when" aria-label="Dates">
+        <option value="upcoming">Upcoming</option>
+        <option value="today">Today</option>
+        <option value="past">Past</option>
+        <option value="all">All dates</option>
+      </select>
+      <select id="status" aria-label="Status">
+        <option value="">Any status</option>
+        <option value="new">New</option>
+        <option value="confirmed">Confirmed</option>
+        <option value="declined">Declined</option>
+      </select>
+      <input id="search" type="search" placeholder="Search name, email or phone" aria-label="Search">
+    </div>
+    <ul id="list"></ul>
+  </main>
+
+  <script src="config.js"></script>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

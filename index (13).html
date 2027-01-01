@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LUME — Pasta &amp; Fire</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="top">
+    <section class="hero">
+      <video class="shot fit" src="fork.mp4" poster="hero.webp" autoplay muted loop playsinline>
+      </video>
+      <div class="intro">
+        <h1 class="word">LUME</h1>
+        <p class="tag">It begins with very little.</p>
+        <p class="actions">
+          <a class="btn" href="#menu">Explore the menu</a>
+          <a class="btn ghost" href="#reserve">Reserve a table</a>
+        </p>
+      </div>
+    </section>
+    <section id="story" class="story">
+      <div class="stage" style="--open:0%">
+        <h2>Five things.</h2>
+        <div class="ring">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="42" pathLength="1" stroke-dasharray="0 1">
+            </circle>
+          </svg>
+          <div class="core" style="transform:scale(1)">
+            <video src="ingredients-wide.mp4" muted="" playsInline="" preload="auto">
+            </video>
+          </div>
+          <span class="node now" style="left:50%;top:8%;opacity:1">Flour</span>
+          <span class="node" style="left:89.94437368439645%;top:37.02128623625221%;opacity:1">Egg</span>
+          <span class="node" style="left:74.68698059628387%;top:83.97871376374779%;opacity:1">Salt</span>
+          <span class="node" style="left:25.313019403716133%;top:83.97871376374779%;opacity:1">Olive oil</span>
+          <span class="node" style="left:10.055626315603554%;top:37.021286236252195%;opacity:1">Tomatoes</span>
+        </div>
+        <div class="reveal">
+          <video class="fit" src="pasta.mp4" muted playsinline preload="auto">
+          </video>
+          <video class="fit plate-shot" src="fork.mp4" muted playsinline preload="auto" hidden>
+          </video>
+          <h2>Rolled, then pressed through wire.</h2>
+        </div>
+      </div>
+    </section>
+    <section id="signature" class="sig light">
+      <div>
+        <p class="label">The signature</p>
+        <h2 class="huge">Three<br/>tomatoes</h2>
+        <p>Square-cut egg chitarra with tomato slow-roasted, fresh and reduced.</p>
+        <p class="price">₦18,000 <a class="btn" href="#menu">See the menu</a>
+        </p>
+      </div>
+      <img src="hero-tall.webp" alt="Spaghetti with tomato sauce and basil" loading="lazy"/>
+    </section>
+    <section id="menu" class="wheel" tabindex="0" aria-label="Menu wheel">
+      <div class="title" aria-live="polite">
+        <p class="label">Signature · ₦18,000</p>
+        <h2>Chitarra, three tomatoes</h2>
+        <p>Slow-roasted, fresh and reduced, on square-cut egg pasta.</p>
+      </div>
+      <div class="disc" aria-hidden="true">
+        <svg viewBox="0 0 100 100" style="transform:rotate(0deg)">
+          <path id="rim" d="M50 7a43 43 0 1 1-.1 0" fill="none">
+          </path>
+          <text>
+            <textPath href="#rim" textLength="268">FLOUR · EGG · SALT · OLIVE OIL · TOMATOES · TIME · </textPath>
+          </text>
+        </svg>
+      </div>
+      <div class="plates">
+      </div>
+      <div class="arrows">
+        <button aria-label="Previous dish">←</button>
+        <button aria-label="Next dish">→</button>
+      </div>
+    </section>
+    <section class="full">
+      <h2>The full menu</h2>
+      <div class="cols">
+      </div>
+    </section>
+    <section id="approach" class="approach light">
+      <h2 class="huge">A short list leaves nowhere to hide.</h2>
+      <img src="pasta-still.webp" alt="A chitarra with a sheet of egg pasta" loading="lazy"/>
+      <p>The pasta is cut on wire and the sauce is built from a few things. When there are this few, each has to be right.</p>
+    </section>
+    <section id="room" class="room">
+      <h2 class="huge">Sit close. It arrives hot.</h2>
+      <div class="gallery">
+        <img src="interior.webp" alt="The dining room with set tables and an open kitchen" loading="lazy"/>
+        <img src="table.webp" alt="A table for two with spaghetti and red wine" loading="lazy"/>
+        <img src="cutlery.webp" alt="A dark fork and spoon on a linen napkin" loading="lazy"/>
+        <img src="light.webp" alt="A brass lamp above a small table" loading="lazy"/>
+      </div>
+    </section>
+    <section id="reserve" class="reserve">
+      <h2 class="huge">Keep an evening.</h2>
+      <form>
+        <label>Name<input type="text" required="" name="name"/>
+        </label>
+        <label>Email<input type="email" required="" name="email"/>
+        </label>
+        <label>Phone<input type="tel" required="" name="phone"/>
+        </label>
+        <label>Guests<input type="number" required="" min="1" max="12" name="guests" value="2"/>
+        </label>
+        <label>Date<input type="date" required="" min="2026-12-30" name="date"/>
+        </label>
+        <label>Time<input type="time" required="" name="time"/>
+        </label>
+        <label class="wide">Notes<textarea name="notes" rows="2">
+          </textarea>
+        </label>
+        <button class="btn">Request a table</button>
+        <div role="status" class="wide">
+        </div>
+      </form>
+    </section>
+    <section id="visit" class="visit light">
+      <div>
+        <h2>Find us</h2>
+        <p>12 Ember Lane, Victoria Island, Lagos, Nigeria<br/>
+          <small>Demonstration address. The map shows a nearby area of Victoria Island.</small>
+        </p>
+        <table>
+          <caption>Opening hours</caption>
+          <tbody>
+            <tr>
+              <th scope="row">Monday</th>
+              <td>Closed</td>
+            </tr>
+            <tr>
+              <th scope="row">Tuesday to Thursday</th>
+              <td>12:00 to 22:00</td>
+            </tr>
+            <tr>
+              <th scope="row">Friday and Saturday</th>
+              <td>12:00 to 23:00</td>
+            </tr>
+            <tr>
+              <th scope="row">Sunday</th>
+              <td>13:00 to 21:00</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="acts">
+          <button class="btn">Check we’re open</button>
+          <a class="btn line" target="_blank" rel="noreferrer" href="https://www.google.com/maps/dir/?api=1&amp;destination=Adeola%20Odeku%20Street%2C%20Victoria%20Island%2C%20Lagos">Get directions</a>
+        </p>
+        <p role="status">
+        </p>
+      </div>
+      <iframe class="map" title="Map of Victoria Island" loading="lazy" src="https://maps.google.com/maps?q=Adeola%20Odeku%20Street%2C%20Victoria%20Island%2C%20Lagos&amp;z=15&amp;output=embed">
+      </iframe>
+    </section>
+  </main>
+  <footer>
+    <p class="giant">LUME</p>
+    <p class="label">Pasta &amp; Fire</p>
+    <div class="cols">
+      <div>
+        <a href="#menu">Menu</a>
+        <a href="#approach">Our approach</a>
+        <a href="#room">The room</a>
+        <a href="#visit">Visit</a>
+      </div>
+      <p>12 Ember Lane, Victoria Island, Lagos, Nigeria<br/>Closed Mondays</p>
+      <p>+234 000 000 0000 (demo number)<br/>hello@lume-pasta.example.com<br/>
+        <a href="https://www.instagram.com/lume.pasta.demo/" target="_blank" rel="noreferrer">@lume.pasta.demo</a>
+      </p>
+      <div>
+        <a class="btn" href="#reserve">Reserve a table</a>
+      </div>
+    </div>
+    <p class="small">LUME is a fictional restaurant. Address, contacts and prices are demonstration details.</p>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
